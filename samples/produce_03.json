@@ -1,0 +1,19 @@
+{
+ "items": [
+  {
+   "major_mm": 60.38792782933176,
+   "minor_mm": 54.165352763226004,
+   "ripeness": "turning"
+  },
+  {
+   "major_mm": 66.71260513455607,
+   "minor_mm": 61.43551824580193,
+   "ripeness": "turning"
+  },
+  {
+   "major_mm": 67.3562126452237,
+   "minor_mm": 58.11037998160862,
+   "ripeness": "unripe"
+  }
+ ]
+}
